@@ -1,0 +1,22 @@
+.myclass{
+    color:blue;
+}
+*{
+    background-color: blueviolet;
+}
+.class1{
+    display: block;
+    width: 200px;
+    height: 150px;
+    border: 2px double black;
+    padding: 20px;
+    background-color: blue;
+}
+.class2{
+    display: block;
+    width: 200px;
+    height: 150px;
+    border: 2px double green;
+    padding: 20px;
+    background-color: blue;
+}
